@@ -1,0 +1,13 @@
+# 本機資料：內含 jobToken 等憑證，絕對不可上 git
+data/*
+!data/.gitkeep
+
+# 個人設定（含錢包位址、報名時間）
+config/campaign.local.json
+
+# 研報輸出
+reports/
+
+node_modules/
+.DS_Store
+*.log

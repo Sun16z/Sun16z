@@ -1,0 +1,15 @@
+{
+  "name": "bstock-pnl-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "bStock AI PnL 交易大賽的本機工具包：FIFO Realized PnL 計算、Agent Studio 研報保管、x402 門檻追蹤",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "pnl": "node tools/pnl.mjs",
+    "jobs": "node tools/jobs.mjs",
+    "calls": "node tools/calls.mjs",
+    "status": "node tools/status.mjs"
+  }
+}

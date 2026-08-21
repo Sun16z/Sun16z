@@ -1,0 +1,9 @@
+{
+  "effectiveWeek": "2026-08-17 ~ 2026-08-23",
+  "fetchedAt": "2026-08-21T10:00:00Z",
+  "source": "test fixture",
+  "tokens": [
+    { "ticker": "NVDA", "symbol": "NVDAB", "address": "0xaaaa0000000000000000000000000000000000b1" },
+    { "ticker": "TSLA", "symbol": "TSLAB", "address": "0xaaaa0000000000000000000000000000000000b2" }
+  ]
+}

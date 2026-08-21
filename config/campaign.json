@@ -1,0 +1,53 @@
+{
+  "_": "bStock AI PnL 交易大賽參數。所有數字與規則口徑「以官方活動頁為準」，此檔僅為本機工具的預設值。",
+  "_officialPages": {
+    "活動頁": "https://web3.binance.com/en/activity/unified-tc/agentic-pnl",
+    "開發者文件": "https://web3.binance.com/en/dev-docs/products/agentic-wallet/use-cases/campaigns/bstock-pnl-contest",
+    "合格清單": "https://web3.binance.com/en/dev-docs/products/agentic-wallet/use-cases/campaigns/bstock-eligible-tokens"
+  },
+
+  "period": {
+    "start": "2026-08-17T09:00:00Z",
+    "end": "2026-09-01T00:00:00Z"
+  },
+
+  "_registeredAt": "你在活動頁按下 Join 的時間 (ISO 8601)。此時間之前的交易一律不計分。請填成你自己的實際報名時間，留 null 則工具無法判斷報名切點，會全部示警。",
+  "registeredAt": null,
+
+  "_walletAddress": "參賽綁定的 Agentic Wallet 位址，用於核對抓下來的 tx-history 是不是同一個錢包。",
+  "walletAddress": null,
+
+  "thresholds": {
+    "_": "官方 skill campaign.md 寫 Realized PnL >= 0；使用者拿到的活動說明寫 > 0。兩者並存，以官方活動頁為準，故此處可切換。",
+    "cmcCalls": 3,
+    "agentStudioCalls": 3,
+    "realizedPnlRule": ">=0"
+  },
+
+  "_eligiblePaymentTokens": "買入 bStock 時，只有用這 5 種付款幣，該筆才計入大賽 Realized PnL。",
+  "eligiblePaymentTokens": ["BNB", "USDT", "USDC", "U", "USD1"],
+
+  "_stableTokens": "視為 1:1 美元計價的穩定幣。BNB 不在此列，因為 tx-history 不含當時幣價，需人工補價。",
+  "stableTokens": ["USDT", "USDC", "U", "USD1"],
+
+  "_cmcValidTools": "CMC 只有這 4 個 tool 算有效呼叫。free 的 tools/list、find_skill、search_* 不算；其他付費 tool 就算扣了錢也不算。",
+  "cmcValidTools": [
+    "execute_skill",
+    "get_crypto_metrics",
+    "get_global_metrics_latest",
+    "get_upcoming_macro_events"
+  ],
+
+  "limits": {
+    "_": "x402 每日支付上限 20 USD；Agent Studio 每錢包每滾動小時 30 次呼叫。",
+    "x402DailyUsd": 20,
+    "agentStudioCallsPerRollingHour": 30
+  },
+
+  "endpoints": {
+    "cmc": "https://mcp.coinmarketcap.com/x402/mcp",
+    "agentStudio": "https://stock-agent.bnbchain.org",
+    "rwaTokenList": "https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/market/token/rwa/stock/detail/list/ai?type=3",
+    "eligibleListPage": "https://web3.binance.com/zh-CN/dev-docs/products/agentic-wallet/use-cases/campaigns/bstock-eligible-tokens"
+  }
+}

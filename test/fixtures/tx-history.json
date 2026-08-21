@@ -1,0 +1,99 @@
+{
+  "success": true,
+  "data": {
+    "transactions": [
+      {
+        "txType": "swap",
+        "txHash": "0xbuy1",
+        "txTime": "2026-08-18T10:00:00+08:00",
+        "binanceChainId": "56",
+        "status": "confirmed",
+        "txHashList": [{
+          "binanceChainId": "56", "txHash": "0xbuy1", "status": "confirmed",
+          "networkFee": {"feeTokenSymbol":"BNB","feeValue":"300000000000000","feeTokenDecimals":18},
+          "instructions": {
+            "send": [{"amount":"20000000000000000000","tokenInfo":{"contractAddress":"0x55d398326f99059fF775485246999027B3197955","symbol":"USDT","decimals":18}}],
+            "receive": [{"amount":"2000000000000000000","tokenInfo":{"contractAddress":"0xaaaa0000000000000000000000000000000000b1","symbol":"NVDAB","decimals":18}}]
+          }
+        }]
+      },
+      {
+        "txType": "swap",
+        "txHash": "0xbuy2",
+        "txTime": "2026-08-19T10:00:00+08:00",
+        "binanceChainId": "56",
+        "status": "confirmed",
+        "txHashList": [{
+          "binanceChainId": "56", "txHash": "0xbuy2", "status": "confirmed",
+          "networkFee": {"feeTokenSymbol":"BNB","feeValue":"310000000000000","feeTokenDecimals":18},
+          "instructions": {
+            "send": [{"amount":"40000000000000000000","tokenInfo":{"contractAddress":"0x55d398326f99059fF775485246999027B3197955","symbol":"USDT","decimals":18}}],
+            "receive": [{"amount":"2000000000000000000","tokenInfo":{"contractAddress":"0xaaaa0000000000000000000000000000000000b1","symbol":"NVDAB","decimals":18}}]
+          }
+        }]
+      },
+      {
+        "txType": "swap",
+        "txHash": "0xsell1",
+        "txTime": "2026-08-20T10:00:00+08:00",
+        "binanceChainId": "56",
+        "status": "confirmed",
+        "txHashList": [{
+          "binanceChainId": "56", "txHash": "0xsell1", "status": "confirmed",
+          "networkFee": {"feeTokenSymbol":"BNB","feeValue":"320000000000000","feeTokenDecimals":18},
+          "instructions": {
+            "send": [{"amount":"3000000000000000000","tokenInfo":{"contractAddress":"0xaaaa0000000000000000000000000000000000b1","symbol":"NVDAB","decimals":18}}],
+            "receive": [{"amount":"45000000","tokenInfo":{"contractAddress":"0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d","symbol":"USDC","decimals":6}}]
+          }
+        }]
+      },
+      {
+        "txType": "swap",
+        "txHash": "0xondo",
+        "txTime": "2026-08-20T12:00:00+08:00",
+        "binanceChainId": "56",
+        "status": "confirmed",
+        "txHashList": [{
+          "binanceChainId": "56", "txHash": "0xondo", "status": "confirmed",
+          "networkFee": {"feeTokenSymbol":"BNB","feeValue":"300000000000000","feeTokenDecimals":18},
+          "instructions": {
+            "send": [{"amount":"10000000000000000000","tokenInfo":{"contractAddress":"0x55d398326f99059fF775485246999027B3197955","symbol":"USDT","decimals":18}}],
+            "receive": [{"amount":"1000000000000000000","tokenInfo":{"contractAddress":"0xdddd0000000000000000000000000000000000on","symbol":"AAPLon","decimals":18}}]
+          }
+        }]
+      },
+      {
+        "txType": "swap",
+        "txHash": "0xbadpay",
+        "txTime": "2026-08-20T13:00:00+08:00",
+        "binanceChainId": "56",
+        "status": "confirmed",
+        "txHashList": [{
+          "binanceChainId": "56", "txHash": "0xbadpay", "status": "confirmed",
+          "networkFee": {"feeTokenSymbol":"BNB","feeValue":"300000000000000","feeTokenDecimals":18},
+          "instructions": {
+            "send": [{"amount":"5000000000000000000","tokenInfo":{"contractAddress":"0xcccc000000000000000000000000000000000001","symbol":"CAKE","decimals":18}}],
+            "receive": [{"amount":"1000000000000000000","tokenInfo":{"contractAddress":"0xaaaa0000000000000000000000000000000000b2","symbol":"TSLAB","decimals":18}}]
+          }
+        }]
+      },
+      {
+        "txType": "swap",
+        "txHash": "0xprep",
+        "txTime": "2026-08-17T09:00:00+08:00",
+        "binanceChainId": "56",
+        "status": "confirmed",
+        "txHashList": [{
+          "binanceChainId": "56", "txHash": "0xprep", "status": "confirmed",
+          "networkFee": {"feeTokenSymbol":"BNB","feeValue":"200000000000000","feeTokenDecimals":18},
+          "instructions": {
+            "send": [{"amount":"100000000000000000","tokenInfo":{"contractAddress":"0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE","symbol":"BNB","decimals":18}}],
+            "receive": [{"amount":"87686076196559241381","tokenInfo":{"contractAddress":"0x55d398326f99059fF775485246999027B3197955","symbol":"USDT","decimals":18}}]
+          }
+        }]
+      }
+    ],
+    "hasMore": false,
+    "nextCursor": null
+  }
+}
