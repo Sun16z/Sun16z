@@ -1,6 +1,6 @@
 # Hi, I'm Justin Hsieh (Sun16z)
 
-Builder, formal math researcher, and Web3 OG based in Taipei, Taiwan.
+Builder, formal math researcher, and Web3 based in Taipei, Taiwan.
 Currently working across permanent memory infrastructure, AI agent orchestration, quantitative tooling, and Lean 4 formal verification.
 
 ## Featured Work
@@ -10,7 +10,6 @@ Currently working across permanent memory infrastructure, AI agent orchestration
 
 ### Products & Web3
 * **[Onside](https://onside.somewhen.life)**: Digital legacy and permanent memory preservation platform built on Arweave.
-* **[Somewhen](https://games.somewhen.life)**: Family memory platform paired with WebGL / Three.js interactive educational mini-games.
 
 ### AI Agents & Quantitative Tooling
 * **OpenClaw**: 24/7 local multi-model AI agent workflow orchestrating Gemini, Claude, Codex, and MCP pipelines for automated market monitoring and alerts.
@@ -21,4 +20,4 @@ Currently working across permanent memory infrastructure, AI agent orchestration
 
 ## Connect
 * Website: [onside.somewhen.life](https://onside.somewhen.life)
-* X (Twitter): [@你的帳號](https://x.com/你的帳號)
+* X (Twitter): [@jclub888](https://x.com/jclub888)
