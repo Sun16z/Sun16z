@@ -1,23 +1,21 @@
-# Hi, I'm Justin Hsieh (Sun16z)
+# Hi, I'm Chi Hsien Hsieh (Justin Hsieh)
 
-Builder, formal math researcher, and Web3 based in Taipei, Taiwan.
-Currently working across permanent memory infrastructure, AI agent orchestration, quantitative tooling, and Lean 4 formal verification.
+Independent researcher based in Taipei, Taiwan, working on **computational biology**, **formal mathematics in Lean 4**, and **reproducible scientific computing**.
 
-## Featured Work
+## Featured Research
 
-### Formal Mathematics & Theorem Proving
-* **[min-modulus-gap](https://github.com/Sun16z/min-modulus-gap)**: Lean 4 formalization and computational study of the Erdős Distinct Subset Sums Conjecture, exploring Delsarte-Krawtchouk bounds and quaternary MRRW-1 rank lower bounds.
+### Computational Biology & Methodological Audits
+- **[alphafold-kinome-audit](https://github.com/Sun16z/alphafold-kinome-audit)**: Independent 6-species methodological audit of AlphaFold Kinome (Basu et al., 2026), covering kinase self-assignment, official Kinase Library v1.2.0 PSSM baselines, and PDHK-family activation-segment ranking (bioRxiv preprint submitted).
 
-### Products & Web3
-* **[Onside](https://onside.somewhen.life)**: Digital legacy and permanent memory preservation platform built on Arweave.
-
-### AI Agents & Quantitative Tooling
-* **OpenClaw**: 24/7 local multi-model AI agent workflow orchestrating Gemini, Claude, Codex, and MCP pipelines for automated market monitoring and alerts.
-* **Quant & Market Systems**: Liquidity indicators, macro credit spread tracking, and automated P2P lending scripts.
+### Formal Mathematics & Theorem Proving (Lean 4)
+- **[erdos789](https://github.com/Sun16z/erdos789)**: Pure-kernel Lean 4 formalization of Erdős Problem #789 (DeepMind `formal-conjectures` PR #9357 merged).
+- **[oqp35-ame](https://github.com/Sun16z/oqp35-ame)**: Lean 4 formalization and exact-arithmetic study of FormalConjectures OQP #35, including odd-N density-matrix rank bounds and AME(13, 26).
+- **[qc-code-lp](https://github.com/Sun16z/qc-code-lp)**: Lean 4 formalization of Delsarte-Krawtchouk linear programming bounds for binary 2-quasi-cyclic codes (Zenodo DOI: `10.5281/zenodo.24876310`).
+- **[min-modulus-gap](https://github.com/Sun16z/min-modulus-gap)**: Lean 4 formalization and structural analysis of Fonollosa's Conjecture 1 (`arXiv:2607.08366`).
 
 ## Focus Areas
-`Lean 4` `Formal Verification` `TypeScript` `Python` `WebGL / Three.js` `AI Agents` `Arweave` `Quant Tooling`
+`Computational Biology` `Lean 4 Formal Verification` `Python` `Statistical Auditing` `Reproducible Pipelines`
 
 ## Connect
-* Website: [onside.somewhen.life](https://onside.somewhen.life)
-* X (Twitter): [@jclub888](https://x.com/jclub888)
+- **ORCID**: [0009-0008-2077-3920](https://orcid.org/0009-0008-2077-3920)
+- **GitHub**: [github.com/Sun16z](https://github.com/Sun16z)
