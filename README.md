@@ -1,26 +1,35 @@
 # Chi Hsien Hsieh (Justin Hsieh)
 
-Independent researcher in Taipei. I use AI-assisted, machine-checked workflows to audit scientific claims — formal mathematics in Lean 4, biomedical method audits, and Taiwan market data — with every result tied to a checkable certificate, dataset, or DOI.
+Independent researcher in Taipei. I use Lean 4, exact computation and AI-assisted research to check mathematical arguments and audit scientific methods.
 
-## Formal Mathematics (Lean 4)
+[ORCID](https://orcid.org/0009-0008-2077-3920) · [Citations and research notes](CITATIONS.md) · [Threads](https://www.threads.com/@justin_hsieh_)
 
-- **[min-modulus-gap](https://github.com/Sun16z/min-modulus-gap)** — Kernel-checked $(23/16)\cdot 2^{n-1}$ lower bound and $N_{\min}(7)=124$ for Fonollosa's unique multiset-sum conjecture ([Zenodo DOI: 10.5281/zenodo.24926640](https://doi.org/10.5281/zenodo.24926640)). Cited by Renneson (2026-12-12), whose paper claims a complete Lean 4-verified proof of the conjecture and lists this work's lower bound, $N_{\min}(7)=124$, and antipodal-pair projection among the three prior-work ideas entering the proof. That proof has not yet completed peer review.
-- **[erdos789](https://github.com/Sun16z/erdos789)** — Pure-kernel Lean 4 formalization of Erdős Problem #789: 15 audited declarations, 0 `sorry`.
-- **[oqp35-ame](https://github.com/Sun16z/oqp35-ame)** — Lean 4 formalization and exact-arithmetic study of absolutely maximally entangled states (OQP #35), including odd-$N$ density-matrix rank bounds and AME(13, 26). [DOI: 10.5281/zenodo.24738986](https://doi.org/10.5281/zenodo.24738986)
-- **[qc-code-lp](https://github.com/Sun16z/qc-code-lp)** — Lean 4 Delsarte–Krawtchouk linear-programming bounds with exact integer Farkas certificates for binary 2-quasi-cyclic codes. [DOI: 10.5281/zenodo.24876310](https://doi.org/10.5281/zenodo.24876310)
-- **[hqc-dfr-lean](https://github.com/Sun16z/hqc-dfr-lean)** — Lean 4 formalization and outward-rounded numerical auditing of NIST HQC decryption-failure-rate modeling.
-- **[coarsened-cyclic-reconstruction](https://github.com/Sun16z/coarsened-cyclic-reconstruction)** — Exact-arithmetic and Lean 4 study of coarsened symmetric-difference reconstruction on prime cyclic groups.
+## Research results
 
-## Biomedical Audit
+Each entry links the claim to its scope, supporting files and citation record. Lean coverage refers to the statements identified in each project.
 
-- **[alphafold-kinome-audit](https://github.com/Sun16z/alphafold-kinome-audit)** — Independent proteome-wide audit of AlphaFold Kinome across six eukaryotes (548,045 phosphosites, 1,303 kinases): kinase self-assignment ranked first on 64.09% of benchmark sites, and a dual-track ranking raised external Top-1 recall from 19.06% to 41.44%.
+| Project | Contribution | Record |
+| --- | --- | --- |
+| **[Unique multiset sums](results/min-modulus-gap/README.md)** | The least modulus for seven elements is 124. A general lower bound holds for every n ≥ 3 in the cyclic case. | Preprint · Lean 4 |
+| **[Erdős #789](results/erdos-789/README.md)** | A formal proof of Straus’s upper bound, with the explicit inequality h(n)² ≤ 6n. | Partial result · Lean 4 |
+| **[AlphaFold Kinome](results/alphafold-kinome/README.md)** | On a 362-site human benchmark, separating external kinases raised Top-1 recall from 19.06% to 41.44%. | Method audit · Report |
+| **[Open Quantum Problem #35](results/oqp35-ame/README.md)** | A formal proof for AME(13, 26) and rank bounds for odd qubit counts from 9 to 33. | Specific cases · Lean 4 |
+| **[Hasse coefficient independence](results/hasse-coefficients/README.md)** | A sufficient window length for independence of elliptic integral series, with explicit characteristic conditions. | Preprint · Partial Lean 4 |
+| **[Cyclic reconstruction](results/cyclic-reconstruction/README.md)** | Inequivalent sets at primes 11, 17 and 23 can agree at every order of the coarsened spectrum. | Manuscript · Lean 4 |
+| **[QC code certificates](results/qc-code-lp/README.md)** | An archived collection of exact, machine-checkable certificates for binary 2-quasi-cyclic codes. | Research software · Lean 4 |
+| **[HQC model audit](results/hqc-model-audit/README.md)** | A manuscript and Lean 4 research record for an audit of HQC modeling assumptions. | Repository manuscript |
 
-## Markets & Products
+## Where the work appears
 
-- **[active-etf-command](https://github.com/Sun16z/active-etf-command)** — Taiwan active-ETF market data and analysis tooling.
-- **[etfmap](https://github.com/Sun16z/etfmap)** — ETF holdings / overlap visualization for Taiwan-listed funds.
+Three preprints cite the unique multiset-sum project. A report by BrightBurrow Labs uses the separate ranking tracks from the AlphaFold Kinome audit. Cinna Davis discusses the Erdős #789 project in a research note.
 
-## Connect
+[Read the passages and check the references](CITATIONS.md)
 
-- **ORCID**: [0009-0008-2077-3920](https://orcid.org/0009-0008-2077-3920)
-- **Threads**: [@justin_hsieh_](https://www.threads.com/@justin_hsieh_)
+## Markets and products
+
+- [active-etf-command](https://github.com/Sun16z/active-etf-command) · Market data and analysis for Taiwan’s active ETFs.
+- [etfmap](https://github.com/Sun16z/etfmap) · Holdings and overlap across Taiwan-listed funds.
+
+## Contact
+
+[ORCID 0009-0008-2077-3920](https://orcid.org/0009-0008-2077-3920) · [Threads @justin_hsieh_](https://www.threads.com/@justin_hsieh_)
