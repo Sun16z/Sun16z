@@ -21,10 +21,11 @@ An upper bound alone leaves open whether a fixed positive multiple of √n can a
 | December 2026 | Contribution | Scope |
 | --- | --- | --- |
 | 7 Dec · Justin Hsieh | [Straus upper bound](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000024&version=1) | Formalization of h(n)² ≤ 6n. |
+| 10 Dec · Formal Conjectures | [Merged PR #9357](https://github.com/google-deepmind/formal-conjectures/pull/9357) | Added a [link to the Palomar proof](https://github.com/google-deepmind/formal-conjectures/blob/6db7c07924877fb79795d24585973200f9213d6b/FormalConjectures/ErdosProblems/789.lean#L91-L95) for the upper-bound variant. |
 | 11 Dec · Cinna Davis and OpenAI Codex | [Simultaneous congruences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-789-simultaneous-congruences/README.md) | Sufficient conditions and a limitation of a particular method. |
 | 15 Dec · Elias | [Approved square-root variant](https://conjectures.io/problems/erdos789-erdos-789-variants-sq) | [The proof](https://conjectures.io/results/32552def-0230-4397-b8ad-a0ea6a0fa66c/solution) gives h(n) = o(√n). |
 
-[Davis’s review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-789-simultaneous-congruences/REVIEW.md#L12) explicitly credits Sun16z with assigning a separate modulus to each group and with common-difference estimates. The attribution appears in the discussion of prior work on simultaneous congruences.
+[Davis’s review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-789-simultaneous-congruences/REVIEW.md#L12) explicitly credits Sun16z with assigning a separate modulus to each group and with common-difference estimates. The [research notes](https://github.com/Sun16z/erdos789/blob/2d09c6587878a4595618c8ceb3a4b12f55c0850c/RESEARCH_NOTES.md#L130-L135) and the [common-step lemma](https://github.com/Sun16z/erdos789/blob/2d09c6587878a4595618c8ceb3a4b12f55c0850c/Erdos789/ChannelBarriers.lean#L234-L244) give the assumptions for these estimates.
 
 ## Evidence
 
