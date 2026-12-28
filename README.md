@@ -25,11 +25,6 @@ Three preprints cite the unique multiset-sum project. A report by BrightBurrow L
 
 [Read the passages and check the references](CITATIONS.md)
 
-## Markets and products
-
-- [active-etf-command](https://github.com/Sun16z/active-etf-command) · Market data and analysis for Taiwan’s active ETFs.
-- [etfmap](https://github.com/Sun16z/etfmap) · Holdings and overlap across Taiwan-listed funds.
-
 ## Contact
 
 [ORCID 0009-0008-2077-3920](https://orcid.org/0009-0008-2077-3920) · [Threads @justin_hsieh_](https://www.threads.com/@justin_hsieh_)
