@@ -11,7 +11,7 @@ Each entry links the claim to its scope, supporting files and citation record. L
 | Project | Contribution | Record |
 | --- | --- | --- |
 | **[Unique multiset sums](results/min-modulus-gap/README.md)** | The least modulus for seven elements is 124. A general lower bound holds for every n ≥ 3 in the cyclic case. | Preprint · Lean 4 |
-| **[Erdős #789](results/erdos-789/README.md)** | A formal proof of Straus’s upper bound, with the explicit inequality h(n)² ≤ 6n. | Partial result · Lean 4 |
+| **[Erdős #789](results/erdos-789/README.md)** | [Google DeepMind’s Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6db7c07924877fb79795d24585973200f9213d6b/FormalConjectures/ErdosProblems/789.lean#L91-L95) links to my Lean 4 proof of Straus’s upper bound h(n)² ≤ 6n. | Partial result · [Merged PR #9357](https://github.com/google-deepmind/formal-conjectures/pull/9357) |
 | **[AlphaFold Kinome](results/alphafold-kinome/README.md)** | On a 362-site human benchmark, separating external kinases raised Top-1 recall from 19.06% to 41.44%. | Method audit · Report |
 | **[Open Quantum Problem #35](results/oqp35-ame/README.md)** | A formal proof for AME(13, 26) and rank bounds for odd qubit counts from 9 to 33. | Specific cases · Lean 4 |
 | **[Hasse coefficient independence](results/hasse-coefficients/README.md)** | A sufficient window length for independence of elliptic integral series, with explicit characteristic conditions. | Preprint · Partial Lean 4 |
