@@ -26,6 +26,14 @@ The accompanying report cites CDL-006 v2.2 for the self-assignment issue and use
 
 [p. 4, method](https://zenodo.org/records/25720115/files/alphafold-kinome-phosphosite-vus-v1.0.0-paper.pdf#page=4) · [p. 10, Hsieh (2026)](https://zenodo.org/records/25720115/files/alphafold-kinome-phosphosite-vus-v1.0.0-paper.pdf#page=10)
 
+### Recep Sirin · Kinase self-assignment
+
+[Pre-Registered Structural, Single-Cell, Spatial, and Clinical-Safety Triage of the Human Ser/Thr Kinome in Vitiligo Using AlphaFold Kinome](https://github.com/recepsirin/vitiligo-initiative/blob/5a8265debe64c978cd2fe12511551607985b3c93/docs/kinome/kinome-preprint-draft.md) (The Vitiligo Initiative, Technical Note v1.1, December 2026)
+
+Sirin credits the Sun16z audit in a post hoc check of whether AlphaFold Kinome could rank a substrate as its own kinase. None of the 38 proteins in the vitiligo panel appeared in the model’s list of 372 human kinases, so self-assignment was not possible in this panel.
+
+[Attribution, line 49](https://github.com/recepsirin/vitiligo-initiative/blob/5a8265debe64c978cd2fe12511551607985b3c93/docs/kinome/kinome-preprint-draft.md?plain=1#L49) · [Check 4, line 65](https://github.com/recepsirin/vitiligo-initiative/blob/5a8265debe64c978cd2fe12511551607985b3c93/docs/kinome/kinome-preprint-draft.md?plain=1#L65) · [Results, line 97](https://github.com/recepsirin/vitiligo-initiative/blob/5a8265debe64c978cd2fe12511551607985b3c93/docs/kinome/kinome-preprint-draft.md?plain=1#L97) · [Audit report, lines 103–105](https://github.com/recepsirin/vitiligo-initiative/blob/5a8265debe64c978cd2fe12511551607985b3c93/docs/kinome/kinome-hardening-audit.md?plain=1#L103-L105)
+
 ## Evidence
 
 [Report PDF](https://github.com/Sun16z/alphafold-kinome-audit/blob/main/manuscript/CDL006_AFK_Audit_bioRxiv_v2.2.pdf) · [Version 2.2](https://doi.org/10.5281/zenodo.25093361) · [Code and benchmark definitions](https://github.com/Sun16z/alphafold-kinome-audit) · [All releases](https://doi.org/10.5281/zenodo.25093360)

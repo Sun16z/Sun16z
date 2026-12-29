@@ -21,7 +21,9 @@ Each entry links the claim to its scope, supporting files and citation record. L
 
 ## Where the work appears
 
-Three preprints cite the unique multiset-sum project. A report by BrightBurrow Labs uses the separate ranking tracks from the AlphaFold Kinome audit. Cinna Davis discusses the Erdős #789 project in a research note.
+Three preprints cite the unique multiset-sum project. Cinna Davis discusses the Erdős #789 project in a research note.
+
+A report by BrightBurrow Labs uses the separate ranking tracks from the AlphaFold Kinome audit. In a vitiligo study, [Recep Sirin](CITATIONS.md#recep-sirin--kinase-self-assignment) cites the audit when checking for kinase self-assignment.
 
 [Read the passages and check the references](CITATIONS.md)
 
